@@ -32,5 +32,5 @@ Khi ngồi tổng hợp lại kiến thức sau buổi học, HS/SV đọc lại
 ## Khai báo sử dụng AI
 
 - **Do người làm:** chọn case, toàn bộ chuỗi suy luận Solution → Change → Actor → Situation & Job → Pain, hai pain hypothesis cạnh tranh, Problem Hypothesis, thực hiện phỏng vấn, và Practice Reflection.
-- **Có dùng AI:** cấu trúc lại và biên tập file; rà soát câu hỏi dẫn dắt; draft bảng Evidence Map và Solution Parking Lot (CP1), Conversation Guide (CP2), bản sửa guide (CP4) — đều dựa trên hypothesis và dữ liệu do người làm đưa ra.
+- **Có dùng AI:** cấu trúc lại và biên tập file; rà soát câu hỏi dẫn dắt; draft bảng Actor, bảng Evidence Map và Solution Parking Lot (CP1), Conversation Guide (CP2), bản sửa guide (CP4) — đều dựa trên hypothesis và dữ liệu do người làm đưa ra.
 - **Không dùng AI:** tạo interview data, bịa quote, suy diễn chi tiết user chưa nói.

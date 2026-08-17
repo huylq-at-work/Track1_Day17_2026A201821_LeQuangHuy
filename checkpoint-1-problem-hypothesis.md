@@ -28,12 +28,14 @@ Outcome (chỉ ảnh hưởng, không kiểm soát được): user thật sự m
 
 ## 3. Actor
 
+> _Toàn bộ bảng này là giả định, chưa kiểm chứng._
+
 | Actor | Đang làm gì | Pain / hậu quả | Hưởng lợi gì |
 |---|---|---|---|
-| Học sinh, sinh viên | Dùng sản phẩm, phải đổi hành vi để outcome xảy ra | Trải nghiệm pain trực tiếp | Tổng hợp được kiến thức, đỡ quên |
-| Giảng viên | | Chịu ảnh hưởng nếu problem không được giải quyết | |
-| SV cùng coach lab | | Chịu ảnh hưởng nếu problem không được giải quyết | |
-| Nhà trường | | | Hưởng lợi gián tiếp |
+| Học sinh, sinh viên | Nghe giảng, highlight và note lại chỗ chưa hiểu, sau buổi ngồi ôn lại. Phải đổi hành vi thì outcome mới xảy ra | Trải nghiệm pain trực tiếp: đọc lại note mà vẫn không nối được thành hệ thống, học trước quên sau | Tổng hợp được kiến thức, ôn nhanh hơn, đỡ quên |
+| Giảng viên | Soạn bài, giảng, trả lời thắc mắc trên lớp và sau buổi | Phải giảng lại kiến thức cũ, lớp đi chậm, không biết ai đang hổng chỗ nào | Học viên vào lớp đã nắm bài, đỡ phải nhắc lại, dạy được sâu hơn |
+| SV cùng coach lab | Học và làm lab cùng nhóm, hỏi bài lẫn nhau | Phải giải thích lại phần bạn cùng nhóm chưa nắm, nhóm bị chậm | Cả nhóm cùng nhịp, lab chạy nhanh hơn |
+| Nhà trường | Vận hành chương trình, theo dõi kết quả học | Kết quả học tập và tỉ lệ hoàn thành môn thấp | Hưởng lợi gián tiếp: chất lượng đầu ra và mức độ hài lòng của người học |
 
 Chọn actor: học sinh, sinh viên.
 Vì sao: nhóm này được include vào khá nhiều phần và là nhóm chịu ảnh hưởng chính.
