@@ -58,7 +58,7 @@ Câu đáng sợ là số 1: nếu người ta ghi note xong không bao giờ m�
 - [x] Story opener neo vào "lần gần nhất" → có.
 - [x] Ba câu hỏi chính nối với Big 3 → có, map 1-1.
 - [x] Có ít nhất một câu làm giả thuyết yếu đi → câu 1 (nếu không mở lại note thì hypothesis sập).
-- [ ] Interviewee đáp ứng tiêu chí tuyển → xác nhận bằng recruitment check trước khi bắt đầu.
-- [ ] Đã biết phỏng vấn ai → cần điền.
+- [x] Interviewee đáp ứng tiêu chí tuyển → đã hỏi recruitment check trước khi bắt đầu, pass.
+- [x] Đã biết phỏng vấn ai → Phạm Duy Hoàn (2026A201378), ngoài nhóm.
 
 **Cần tránh trong lúc hỏi:** không dùng chữ "AI", "tự động", "tính năng", "sơ đồ tư duy". Nếu người ta tự nói ra thì được, mình chỉ đào tiếp.
